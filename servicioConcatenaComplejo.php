@@ -13,7 +13,7 @@ $server->wsdl->addComplexType(
     'struct',//tipo estructura u objeto en PHP
     'all',//siempre all
     '',//restriccion
-    array(
+    elements: array(
         "cadena1"=> array('name'=>'cadena1','type' => 'xsd:string'),
         "cadena2"=> array('name'=>'cadena2','type' => 'xsd:string')
     )//definicion del tipo

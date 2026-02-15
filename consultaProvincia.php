@@ -8,12 +8,14 @@ $cliente = new nusoap_client("https://ovc.catastro.meh.es/ovcservweb/OVCSWLocali
 $resultado = $cliente->call("ObtenerProvincias", array());//la operacion hay que mirarla en el xml
 
 //hacemos un var_dump para poder ver los datos completos
-//var_dump($resultado);
+// var_dump($resultado);
 
 $provincias= $resultado['consulta_provinciero']['provinciero']['prov'];
+// var_dump($provincias);
 
-foreach ($provincias as $provincia){
-    echo($provincia['np']."<br>");
+// echo($provincias);
+ foreach ($provincias as $provincia){
+     echo($provincia['np']."<br>");
 };
 
 ?>
